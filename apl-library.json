@@ -1,20 +1,20 @@
 {
-  "name": "momepy",
-  "package": "momepy",
-  "version": "1.0.0",
-  "title": "مكتبة momepy — مكتبة momepy للغة APL للغة APL",
-  "description": "مكتبة momepy للغة APL. كلمات عربية للغة APL تلف حزمة momepy.",
-  "entry": "momepy_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "momepy"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "momepy"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-momepy"
+ "name": "momepy",
+ "package": "momepy",
+ "version": "1.0.0",
+ "title": "مكتبة momepy للغة APL",
+ "description": "مكتبة momepy للغة APL. كلمات عربية للغة APL تلف حزمة momepy.",
+ "entry": "momepy_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "momepy"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "momepy"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-momepy"
 }
